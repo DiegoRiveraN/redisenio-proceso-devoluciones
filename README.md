@@ -17,4 +17,4 @@ Se utilizó WhatsApp para coordinar la atención entre las áreas y dar seguimie
 El proceso quedó implementado y permitió dar seguimiento a las devoluciones desde la solicitud hasta el cierre, con mayor control sobre el registro y el destino de la mercancía.
 ## Diagrama del proceso
 
-[Ver el flujo anterior y las dos rutas del proceso rediseñado (PDF)](./Diagramas%20para%20el%20redise%C3%B1o%20del%20proceso%20de%20devoluciones%283%29.pdf)
+[Ver el flujo anterior y las dos rutas del proceso rediseñado (PDF)](./Diagramas%20para%20el%20redise%C3%B1o%20del%20proceso%20de%20devoluciones.pdf)
